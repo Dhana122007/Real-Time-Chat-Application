@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Chat Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>ChatConnect</h1>
+            <p>Real-Time Chat Application</p>
+        </header>
+
+        <div id="joinPanel">
+            <h2>Welcome to ChatConnect</h2>
+            <form id="joinForm">
+                <input type="text" id="username"
+                    placeholder="Enter your username"
+                    maxlength="20" required>
+                <button type="submit">Join Chat</button>
+            </form>
+        </div>
+
+        <div id="chatPanel" hidden>
+
+            <div class="chat-header">
+                <h2>Group Chat</h2>
+                <p>Online Users: <span id="userCount">0</span></p>
+            </div>
+
+            <ul id="messages"></ul>
+
+            <form id="messageForm">
+                <input type="text" id="messageInput"
+                    placeholder="Type your message..."
+                    maxlength="500" required>
+                <button type="submit">Send</button>
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
